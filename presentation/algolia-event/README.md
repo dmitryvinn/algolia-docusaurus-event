@@ -1,33 +1,11 @@
-# Website
+# Live demo · June 2020
 
-This website is built using [Docusaurus 2](https://v2.docusaurus.io/), a modern static website generator.
+This is the source shown at the Algolia Community Party. It uses a Docusaurus 2 alpha and is kept here to accompany the [slides](../../Documentation%20Made%20Easy%20with%20Docusaurus.pdf). For a runnable example, **start at the [repository root](../../README.md)**.
 
-### Installation
+## Follow the demo
 
-```
-$ yarn
-```
+1. Compare [the sidebar](sidebars.js) with the [documentation files](docs/).
+2. Look at the [blog post](blog/2019-05-28-hola.md) that imports a React component into Markdown.
+3. Find the [monitoring plugin](../monitoring-plugin/index.js) in the [site configuration](docusaurus.config.js). Compare it with the [modern plugin](../../workshop/route-index.js).
 
-### Local Development
-
-```
-$ yarn start
-```
-
-This command starts a local development server and open up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-### Deployment
-
-```
-$ GIT_USER=<Your GitHub username> USE_SSH=true yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+The [original demo snapshot](https://github.com/dmitryvinn/algolia-docusaurus-event/tree/77c6968466d1edc1f7c3c8050408a0a52746aa37/presentation/algolia-event) preserves the historical manifest and lockfile. The old install and deployment commands are no longer maintained.

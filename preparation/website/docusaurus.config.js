@@ -88,13 +88,13 @@ module.exports = {
           sidebarPath: require.resolve('./sidebars.js'),
           // Please change this to your repo.
           editUrl:
-            'https://github.com/dmitryvinn/algolia-docusaurus-event/edit/master/website/',
+            'https://github.com/dmitryvinn/algolia-docusaurus-event/edit/master/preparation/website/',
         },
         blog: {
           showReadingTime: true,
           // Please change this to your repo.
           editUrl:
-            'https://github.com/dmitryvinn/algolia-docusaurus-event/edit/master/website/',
+            'https://github.com/dmitryvinn/algolia-docusaurus-event/edit/master/preparation/website/',
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
@@ -102,7 +102,5 @@ module.exports = {
       },
     ],
   ],
-  plugins: [ 
-    '/Users/dvinnik/algolia/algolia-docusaurus-event/printing-plugin',
-  ],
+  plugins: [require.resolve('../printing-plugin')],
 };
