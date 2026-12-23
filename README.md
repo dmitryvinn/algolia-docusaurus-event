@@ -36,7 +36,7 @@ The tests also run with just Node and npm, before `npm ci`. They exercise the pl
 
 ## Original talk · Algolia Community Party, June 11, 2020
 
-The [presentation](presentation/) contains the live demo and [preparation](preparation/) contains the more complete rehearsal. Both are historical Docusaurus 2 alpha examples. Their original dependencies and lockfiles are retained for comparison, not recommended for installation or deployment. Use the root project above for current development.
+The [presentation](presentation/) contains the live demo and [preparation](preparation/) contains the more complete rehearsal. Both are historical Docusaurus 2 alpha examples. The [original snapshot](https://github.com/dmitryvinn/algolia-docusaurus-event/tree/77c6968466d1edc1f7c3c8050408a0a52746aa37) preserves their dependency manifests and lockfiles for comparison. The retired alpha sites no longer have separate install paths. Use the root project above for current development.
 
 The old plugins logged a message in `loadContent`. Compare the [conference plugin](presentation/monitoring-plugin/index.js) with the [current plugin](workshop/route-index.js) to see why a list of final routes belongs in `postBuild`.
 
